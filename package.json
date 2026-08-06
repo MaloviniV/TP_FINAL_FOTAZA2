@@ -1,0 +1,32 @@
+{
+  "name": "fotaza-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "db:init": "node initDB.js",
+    "build": "npm run db:init"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MaloviniV/TP_FINAL_FOTAZA2.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MaloviniV/TP_FINAL_FOTAZA2/issues"
+  },
+  "homepage": "https://github.com/MaloviniV/TP_FINAL_FOTAZA2#readme",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "pug": "^3.0.4"
+  }
+}
